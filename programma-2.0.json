@@ -1,0 +1,1732 @@
+{
+  "schemaVersion": 2,
+  "name": "TRAIN/OS 2.0 · Athletic Physique",
+  "status": "provisional-program-ready-for-app-review",
+  "cycleWeeks": 4,
+  "intro": "Ciclo ricorrente a regime. Iniziare con fase di riadattamento e carichi scelti individualmente. Nessun aggiornamento automatico dell'app o dei carichi.",
+  "equipment": [
+    "Technogym UNICA",
+    "Panca inclinabile",
+    "Due manubri regolabili 2,5–24 kg ciascuno",
+    "Tapis roulant inclinabile",
+    "TRX",
+    "Sbarra trazioni",
+    "Maniglie flessioni",
+    "Lebert Equalizer",
+    "Giacca zavorrata 8 kg",
+    "Impugnature sferiche",
+    "Tappetino"
+  ],
+  "schedule": [
+    {
+      "week": 1,
+      "name": "Hybrid",
+      "days": [
+        "legs-shoulders-a",
+        "back-biceps-a",
+        "chest-triceps-a",
+        null,
+        "full-body",
+        "cardio-core",
+        null
+      ]
+    },
+    {
+      "week": 2,
+      "name": "Hypertrophy",
+      "days": [
+        "legs-shoulders-a",
+        "back-biceps-a",
+        "chest-triceps-a",
+        null,
+        "legs-shoulders-b",
+        "back-biceps-b",
+        "chest-triceps-b"
+      ]
+    },
+    {
+      "week": 3,
+      "name": "Hybrid Special",
+      "days": [
+        "legs-shoulders-a",
+        "back-biceps-a",
+        "chest-triceps-a",
+        null,
+        "barrys-inspired",
+        "trx-recovery",
+        null
+      ]
+    },
+    {
+      "week": 4,
+      "name": "Hypertrophy",
+      "days": [
+        "legs-shoulders-a",
+        "back-biceps-a",
+        "chest-triceps-a",
+        null,
+        "legs-shoulders-b",
+        "back-biceps-b",
+        "chest-triceps-b"
+      ]
+    }
+  ],
+  "dayNames": [
+    "Lunedì",
+    "Martedì",
+    "Mercoledì",
+    "Giovedì",
+    "Venerdì",
+    "Sabato",
+    "Domenica"
+  ],
+  "rules": {
+    "warmup": "5 min camminata e 1–2 serie preparatorie dei movimenti principali; escluse dal volume allenante.",
+    "adaptation": [
+      "Prima settimana: una serie in meno per esercizio di forza (minimo 1), RIR 3–4.",
+      "Seconda settimana: mantenere volume ridotto oppure aumentare gradualmente se recuperato, RIR 3.",
+      "Dalla terza/quarta: avvicinarsi al volume completo, RIR 1–3 solo se tollerato; nessun cedimento obbligatorio.",
+      "Hybrid Special soltanto dopo adeguato riadattamento; altrimenti usare settimana Hybrid ordinaria."
+    ],
+    "progression": "Doppia progressione: raggiungere il limite alto di tutte le serie con tecnica stabile e RIR circa 2; poi minimo incremento di carico disponibile, tornando al margine basso. Nessun aumento automatico.",
+    "weights": "Manubri: carico per singolo manubrio salvo indicazione diversa; UNICA: kg pacco pesi; TRX: annotare posizione piedi, leva e lunghezza; corpo libero: kg di eventuale zavorra.",
+    "rest": "Multiarticolari 2–3 min; isolamenti 75–90 sec; prolungare se la qualità delle ripetizioni cala.",
+    "extraCardio": "Nelle settimane Hypertrophy, facoltativi 10–20 minuti moderati dopo dorso o camminata separata. Obiettivo salute complessivo da raggiungere gradualmente includendo movimento quotidiano.",
+    "missedWorkout": "Annotare motivo; non sommare automaticamente due sedute, non recuperare tutto in un giorno. Ripianificare con recupero sufficiente.",
+    "pain": "Non eseguire movimenti che provocano dolore; se ricorrente, chiedi una valutazione professionale.",
+    "stretching": "5–10 min di mobilità/stretching leggero nel weekend, senza sacrificare il riposo."
+  },
+  "workouts": [
+    {
+      "id": "legs-shoulders-a",
+      "name": "Gambe + spalle A",
+      "durationMinutes": 60,
+      "description": "17 serie. Deltoide laterale prioritario; niente shoulder press il lunedì dopo una domenica di petto.",
+      "exercises": [
+        {
+          "id": "db-bulgarian",
+          "name": "Bulgarian split squat",
+          "equipment": "Panca + 2 manubri",
+          "muscles": [
+            "Quadricipiti",
+            "Glutei"
+          ],
+          "musclesPrimary": [
+            "Quadricipiti",
+            "Glutei"
+          ],
+          "musclesSecondary": [],
+          "rest": "2–3 min",
+          "repRange": "8–12",
+          "loadLabel": "Kg per manubrio",
+          "guidance": "Ripetizioni per lato; iniziare senza carico se necessario.",
+          "sets": [
+            {
+              "kg": null,
+              "reps": 8
+            },
+            {
+              "kg": null,
+              "reps": 8
+            },
+            {
+              "kg": null,
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "id": "db-rdl",
+          "name": "Romanian deadlift",
+          "equipment": "2 manubri",
+          "muscles": [
+            "Femorali",
+            "Glutei"
+          ],
+          "musclesPrimary": [
+            "Femorali",
+            "Glutei"
+          ],
+          "musclesSecondary": [],
+          "rest": "2–3 min",
+          "repRange": "8–12",
+          "loadLabel": "Kg per manubrio",
+          "guidance": "Solo se indolore; schiena neutra, carico gestibile. Se provoca dolore, interrompere e preferire TRX hamstring curl/hip thrust, con valutazione professionale se persiste.",
+          "sets": [
+            {
+              "kg": null,
+              "reps": 8
+            },
+            {
+              "kg": null,
+              "reps": 8
+            },
+            {
+              "kg": null,
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "id": "unica-leg-extension",
+          "name": "Leg extension",
+          "equipment": "UNICA",
+          "muscles": [
+            "Quadricipiti"
+          ],
+          "musclesPrimary": [
+            "Quadricipiti"
+          ],
+          "musclesSecondary": [],
+          "rest": "90 sec",
+          "repRange": "10–15",
+          "loadLabel": "Carico UNICA (kg)",
+          "guidance": "",
+          "sets": [
+            {
+              "kg": null,
+              "reps": 10
+            },
+            {
+              "kg": null,
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "id": "trx-hamstring-curl",
+          "name": "TRX hamstring curl",
+          "equipment": "TRX",
+          "muscles": [
+            "Femorali",
+            "Glutei"
+          ],
+          "musclesPrimary": [
+            "Femorali"
+          ],
+          "musclesSecondary": [
+            "Glutei"
+          ],
+          "rest": "90 sec",
+          "repRange": "10–15",
+          "loadLabel": "Zavorra aggiunta (kg)",
+          "guidance": "Regolare la leva/difficoltà; annotare posizione e tecnica.",
+          "sets": [
+            {
+              "kg": 0,
+              "reps": 10
+            },
+            {
+              "kg": 0,
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "id": "db-lateral-raise",
+          "name": "Alzate laterali",
+          "equipment": "2 manubri",
+          "muscles": [
+            "Deltoide laterale"
+          ],
+          "musclesPrimary": [
+            "Deltoide laterale"
+          ],
+          "musclesSecondary": [],
+          "rest": "75–90 sec",
+          "repRange": "12–20",
+          "loadLabel": "Kg per manubrio",
+          "guidance": "Movimento controllato; niente slanci.",
+          "sets": [
+            {
+              "kg": null,
+              "reps": 12
+            },
+            {
+              "kg": null,
+              "reps": 12
+            },
+            {
+              "kg": null,
+              "reps": 12
+            },
+            {
+              "kg": null,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "id": "db-calf-raise",
+          "name": "Calf raises",
+          "equipment": "2 manubri",
+          "muscles": [
+            "Polpacci"
+          ],
+          "musclesPrimary": [
+            "Polpacci"
+          ],
+          "musclesSecondary": [],
+          "rest": "75–90 sec",
+          "repRange": "12–20",
+          "loadLabel": "Kg per manubrio",
+          "guidance": "Ampiezza controllata.",
+          "sets": [
+            {
+              "kg": null,
+              "reps": 12
+            },
+            {
+              "kg": null,
+              "reps": 12
+            },
+            {
+              "kg": null,
+              "reps": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "back-biceps-a",
+      "name": "Dorso + bicipiti A",
+      "durationMinutes": 55,
+      "description": "15 serie. Nessuna trazione obbligatoria.",
+      "exercises": [
+        {
+          "id": "unica-lat-pulldown",
+          "name": "Lat pulldown",
+          "equipment": "UNICA",
+          "muscles": [
+            "Gran dorsale",
+            "Bicipiti/brachiale"
+          ],
+          "musclesPrimary": [
+            "Gran dorsale"
+          ],
+          "musclesSecondary": [
+            "Bicipiti/brachiale"
+          ],
+          "rest": "2–3 min",
+          "repRange": "8–12",
+          "loadLabel": "Carico UNICA (kg)",
+          "guidance": "Presa standard; esclusivamente se indolore. Non tirare dietro la nuca.",
+          "sets": [
+            {
+              "kg": null,
+              "reps": 8
+            },
+            {
+              "kg": null,
+              "reps": 8
+            },
+            {
+              "kg": null,
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "id": "db-supported-row",
+          "name": "Rematore unilaterale con appoggio",
+          "equipment": "Panca + 1 manubrio",
+          "muscles": [
+            "Schiena centrale",
+            "Gran dorsale",
+            "Deltoide posteriore",
+            "Bicipiti/brachiale"
+          ],
+          "musclesPrimary": [
+            "Schiena centrale"
+          ],
+          "musclesSecondary": [
+            "Gran dorsale",
+            "Deltoide posteriore",
+            "Bicipiti/brachiale"
+          ],
+          "rest": "2–3 min",
+          "repRange": "8–12",
+          "loadLabel": "Kg per manubrio",
+          "guidance": "Ripetizioni per lato; appoggio stabile.",
+          "sets": [
+            {
+              "kg": null,
+              "reps": 8
+            },
+            {
+              "kg": null,
+              "reps": 8
+            },
+            {
+              "kg": null,
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "id": "unica-pullover",
+          "name": "Pullover UNICA",
+          "equipment": "UNICA",
+          "muscles": [
+            "Gran dorsale"
+          ],
+          "musclesPrimary": [
+            "Gran dorsale"
+          ],
+          "musclesSecondary": [],
+          "rest": "90 sec",
+          "repRange": "10–15",
+          "loadLabel": "Carico UNICA (kg)",
+          "guidance": "Seguire la configurazione ufficiale UNICA; solo se indolore.",
+          "sets": [
+            {
+              "kg": null,
+              "reps": 10
+            },
+            {
+              "kg": null,
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "id": "unica-reverse-fly",
+          "name": "Reverse fly UNICA",
+          "equipment": "UNICA",
+          "muscles": [
+            "Deltoide posteriore",
+            "Schiena centrale"
+          ],
+          "musclesPrimary": [
+            "Deltoide posteriore"
+          ],
+          "musclesSecondary": [
+            "Schiena centrale"
+          ],
+          "rest": "75–90 sec",
+          "repRange": "12–20",
+          "loadLabel": "Carico UNICA (kg)",
+          "guidance": "Configurazione ufficiale; alternativa reverse fly con manubri su panca inclinata.",
+          "sets": [
+            {
+              "kg": null,
+              "reps": 12
+            },
+            {
+              "kg": null,
+              "reps": 12
+            },
+            {
+              "kg": null,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "id": "unica-arm-curl",
+          "name": "Arm curl",
+          "equipment": "UNICA",
+          "muscles": [
+            "Bicipiti/brachiale"
+          ],
+          "musclesPrimary": [
+            "Bicipiti/brachiale"
+          ],
+          "musclesSecondary": [],
+          "rest": "75–90 sec",
+          "repRange": "8–12",
+          "loadLabel": "Carico UNICA (kg)",
+          "guidance": "",
+          "sets": [
+            {
+              "kg": null,
+              "reps": 8
+            },
+            {
+              "kg": null,
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "id": "db-hammer-curl",
+          "name": "Hammer curl",
+          "equipment": "2 manubri",
+          "muscles": [
+            "Bicipiti/brachiale"
+          ],
+          "musclesPrimary": [
+            "Bicipiti/brachiale"
+          ],
+          "musclesSecondary": [],
+          "rest": "75–90 sec",
+          "repRange": "10–15",
+          "loadLabel": "Kg per manubrio",
+          "guidance": "",
+          "sets": [
+            {
+              "kg": null,
+              "reps": 10
+            },
+            {
+              "kg": null,
+              "reps": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chest-triceps-a",
+      "name": "Petto + tricipiti A / deltoide anteriore",
+      "durationMinutes": 55,
+      "description": "15 serie. La shoulder press fornisce lavoro diretto al deltoide anteriore; evita di sovraccaricarlo il lunedì.",
+      "exercises": [
+        {
+          "id": "db-bench-press",
+          "name": "Dumbbell bench press",
+          "equipment": "Panca piana + 2 manubri",
+          "muscles": [
+            "Petto",
+            "Deltoide anteriore",
+            "Tricipiti"
+          ],
+          "musclesPrimary": [
+            "Petto"
+          ],
+          "musclesSecondary": [
+            "Deltoide anteriore",
+            "Tricipiti"
+          ],
+          "rest": "2–3 min",
+          "repRange": "6–10",
+          "loadLabel": "Kg per manubrio",
+          "guidance": "",
+          "sets": [
+            {
+              "kg": null,
+              "reps": 6
+            },
+            {
+              "kg": null,
+              "reps": 6
+            },
+            {
+              "kg": null,
+              "reps": 6
+            }
+          ]
+        },
+        {
+          "id": "db-incline-press",
+          "name": "Incline dumbbell press",
+          "equipment": "Panca inclinabile + 2 manubri",
+          "muscles": [
+            "Petto",
+            "Deltoide anteriore",
+            "Tricipiti"
+          ],
+          "musclesPrimary": [
+            "Petto"
+          ],
+          "musclesSecondary": [
+            "Deltoide anteriore",
+            "Tricipiti"
+          ],
+          "rest": "2–3 min",
+          "repRange": "8–12",
+          "loadLabel": "Kg per manubrio",
+          "guidance": "Panca moderatamente inclinata, circa 15–30° se confortevole.",
+          "sets": [
+            {
+              "kg": null,
+              "reps": 8
+            },
+            {
+              "kg": null,
+              "reps": 8
+            },
+            {
+              "kg": null,
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "id": "db-shoulder-press",
+          "name": "Seated dumbbell shoulder press",
+          "equipment": "Panca con schienale + 2 manubri",
+          "muscles": [
+            "Deltoide anteriore",
+            "Deltoide laterale",
+            "Tricipiti"
+          ],
+          "musclesPrimary": [
+            "Deltoide anteriore"
+          ],
+          "musclesSecondary": [
+            "Deltoide laterale",
+            "Tricipiti"
+          ],
+          "rest": "2 min",
+          "repRange": "8–12",
+          "loadLabel": "Kg per manubrio",
+          "guidance": "Schienale stabile; nessun dolore. Alternativa UNICA shoulder press se configurazione idonea.",
+          "sets": [
+            {
+              "kg": null,
+              "reps": 8
+            },
+            {
+              "kg": null,
+              "reps": 8
+            },
+            {
+              "kg": null,
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "id": "unica-pushdown",
+          "name": "Triceps pushdown",
+          "equipment": "UNICA",
+          "muscles": [
+            "Tricipiti"
+          ],
+          "musclesPrimary": [
+            "Tricipiti"
+          ],
+          "musclesSecondary": [],
+          "rest": "75–90 sec",
+          "repRange": "10–15",
+          "loadLabel": "Carico UNICA (kg)",
+          "guidance": "Accessorio adatto e fissato correttamente.",
+          "sets": [
+            {
+              "kg": null,
+              "reps": 10
+            },
+            {
+              "kg": null,
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "id": "db-overhead-triceps",
+          "name": "Overhead dumbbell triceps extension",
+          "equipment": "1 manubrio + panca",
+          "muscles": [
+            "Tricipiti"
+          ],
+          "musclesPrimary": [
+            "Tricipiti"
+          ],
+          "musclesSecondary": [],
+          "rest": "75–90 sec",
+          "repRange": "10–15",
+          "loadLabel": "Kg del singolo manubrio",
+          "guidance": "Movimento controllato e indolore.",
+          "sets": [
+            {
+              "kg": null,
+              "reps": 10
+            },
+            {
+              "kg": null,
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "id": "reverse-crunch",
+          "name": "Reverse crunch",
+          "equipment": "Tappetino",
+          "muscles": [
+            "Core"
+          ],
+          "musclesPrimary": [
+            "Core"
+          ],
+          "musclesSecondary": [],
+          "rest": "60–75 sec",
+          "repRange": "12–20",
+          "loadLabel": "Zavorra aggiunta (kg)",
+          "guidance": "",
+          "sets": [
+            {
+              "kg": 0,
+              "reps": 12
+            },
+            {
+              "kg": 0,
+              "reps": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-body",
+      "name": "Full Body",
+      "durationMinutes": 60,
+      "description": "18 serie. Secondo stimolo settimanale, senza cercare il cedimento.",
+      "exercises": [
+        {
+          "id": "db-squat",
+          "name": "Squat con due manubri",
+          "equipment": "2 manubri",
+          "muscles": [
+            "Quadricipiti",
+            "Glutei"
+          ],
+          "musclesPrimary": [
+            "Quadricipiti",
+            "Glutei"
+          ],
+          "musclesSecondary": [],
+          "rest": "2–3 min",
+          "repRange": "8–15",
+          "loadLabel": "Kg per manubrio",
+          "guidance": "",
+          "sets": [
+            {
+              "kg": null,
+              "reps": 8
+            },
+            {
+              "kg": null,
+              "reps": 8
+            },
+            {
+              "kg": null,
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "id": "trx-hamstring-curl",
+          "name": "TRX hamstring curl",
+          "equipment": "TRX",
+          "muscles": [
+            "Femorali",
+            "Glutei"
+          ],
+          "musclesPrimary": [
+            "Femorali"
+          ],
+          "musclesSecondary": [
+            "Glutei"
+          ],
+          "rest": "90 sec",
+          "repRange": "10–15",
+          "loadLabel": "Zavorra aggiunta (kg)",
+          "guidance": "Regolare la leva/difficoltà; annotare posizione e tecnica.",
+          "sets": [
+            {
+              "kg": 0,
+              "reps": 10
+            },
+            {
+              "kg": 0,
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "id": "unica-chest-press",
+          "name": "Chest press",
+          "equipment": "UNICA",
+          "muscles": [
+            "Petto",
+            "Deltoide anteriore",
+            "Tricipiti"
+          ],
+          "musclesPrimary": [
+            "Petto"
+          ],
+          "musclesSecondary": [
+            "Deltoide anteriore",
+            "Tricipiti"
+          ],
+          "rest": "2–3 min",
+          "repRange": "8–12",
+          "loadLabel": "Carico UNICA (kg)",
+          "guidance": "",
+          "sets": [
+            {
+              "kg": null,
+              "reps": 8
+            },
+            {
+              "kg": null,
+              "reps": 8
+            },
+            {
+              "kg": null,
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "id": "trx-row",
+          "name": "TRX row",
+          "equipment": "TRX",
+          "muscles": [
+            "Schiena centrale",
+            "Gran dorsale",
+            "Deltoide posteriore",
+            "Bicipiti/brachiale"
+          ],
+          "musclesPrimary": [
+            "Schiena centrale"
+          ],
+          "musclesSecondary": [
+            "Gran dorsale",
+            "Deltoide posteriore",
+            "Bicipiti/brachiale"
+          ],
+          "rest": "2 min",
+          "repRange": "8–15",
+          "loadLabel": "Zavorra aggiunta (kg)",
+          "guidance": "Annotare inclinazione/posizione dei piedi.",
+          "sets": [
+            {
+              "kg": 0,
+              "reps": 8
+            },
+            {
+              "kg": 0,
+              "reps": 8
+            },
+            {
+              "kg": 0,
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "id": "db-lateral-raise",
+          "name": "Alzate laterali",
+          "equipment": "2 manubri",
+          "muscles": [
+            "Deltoide laterale"
+          ],
+          "musclesPrimary": [
+            "Deltoide laterale"
+          ],
+          "musclesSecondary": [],
+          "rest": "75–90 sec",
+          "repRange": "12–20",
+          "loadLabel": "Kg per manubrio",
+          "guidance": "Movimento controllato; niente slanci.",
+          "sets": [
+            {
+              "kg": null,
+              "reps": 12
+            },
+            {
+              "kg": null,
+              "reps": 12
+            },
+            {
+              "kg": null,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "id": "db-reverse-fly",
+          "name": "Reverse fly su panca inclinata",
+          "equipment": "Panca inclinata + 2 manubri",
+          "muscles": [
+            "Deltoide posteriore",
+            "Schiena centrale"
+          ],
+          "musclesPrimary": [
+            "Deltoide posteriore"
+          ],
+          "musclesSecondary": [
+            "Schiena centrale"
+          ],
+          "rest": "75–90 sec",
+          "repRange": "12–20",
+          "loadLabel": "Kg per manubrio",
+          "guidance": "Petto appoggiato alla panca.",
+          "sets": [
+            {
+              "kg": null,
+              "reps": 12
+            },
+            {
+              "kg": null,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "id": "db-calf-raise",
+          "name": "Calf raises",
+          "equipment": "2 manubri",
+          "muscles": [
+            "Polpacci"
+          ],
+          "musclesPrimary": [
+            "Polpacci"
+          ],
+          "musclesSecondary": [],
+          "rest": "75–90 sec",
+          "repRange": "12–20",
+          "loadLabel": "Kg per manubrio",
+          "guidance": "Ampiezza controllata.",
+          "sets": [
+            {
+              "kg": null,
+              "reps": 12
+            },
+            {
+              "kg": null,
+              "reps": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "legs-shoulders-b",
+      "name": "Gambe + spalle B",
+      "durationMinutes": 60,
+      "description": "18 serie. Shoulder press il venerdì; domenica niente press sopra la testa.",
+      "exercises": [
+        {
+          "id": "db-squat",
+          "name": "Squat con due manubri",
+          "equipment": "2 manubri",
+          "muscles": [
+            "Quadricipiti",
+            "Glutei"
+          ],
+          "musclesPrimary": [
+            "Quadricipiti",
+            "Glutei"
+          ],
+          "musclesSecondary": [],
+          "rest": "2–3 min",
+          "repRange": "8–15",
+          "loadLabel": "Kg per manubrio",
+          "guidance": "",
+          "sets": [
+            {
+              "kg": null,
+              "reps": 8
+            },
+            {
+              "kg": null,
+              "reps": 8
+            },
+            {
+              "kg": null,
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "id": "db-rdl",
+          "name": "Romanian deadlift",
+          "equipment": "2 manubri",
+          "muscles": [
+            "Femorali",
+            "Glutei"
+          ],
+          "musclesPrimary": [
+            "Femorali",
+            "Glutei"
+          ],
+          "musclesSecondary": [],
+          "rest": "2–3 min",
+          "repRange": "8–12",
+          "loadLabel": "Kg per manubrio",
+          "guidance": "Solo se indolore; schiena neutra, carico gestibile. Se provoca dolore, interrompere e preferire TRX hamstring curl/hip thrust, con valutazione professionale se persiste.",
+          "sets": [
+            {
+              "kg": null,
+              "reps": 8
+            },
+            {
+              "kg": null,
+              "reps": 8
+            },
+            {
+              "kg": null,
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "id": "unica-leg-extension",
+          "name": "Leg extension",
+          "equipment": "UNICA",
+          "muscles": [
+            "Quadricipiti"
+          ],
+          "musclesPrimary": [
+            "Quadricipiti"
+          ],
+          "musclesSecondary": [],
+          "rest": "90 sec",
+          "repRange": "10–15",
+          "loadLabel": "Carico UNICA (kg)",
+          "guidance": "",
+          "sets": [
+            {
+              "kg": null,
+              "reps": 10
+            },
+            {
+              "kg": null,
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "id": "trx-hamstring-curl",
+          "name": "TRX hamstring curl",
+          "equipment": "TRX",
+          "muscles": [
+            "Femorali",
+            "Glutei"
+          ],
+          "musclesPrimary": [
+            "Femorali"
+          ],
+          "musclesSecondary": [
+            "Glutei"
+          ],
+          "rest": "90 sec",
+          "repRange": "10–15",
+          "loadLabel": "Zavorra aggiunta (kg)",
+          "guidance": "Regolare la leva/difficoltà; annotare posizione e tecnica.",
+          "sets": [
+            {
+              "kg": 0,
+              "reps": 10
+            },
+            {
+              "kg": 0,
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "id": "db-shoulder-press",
+          "name": "Seated dumbbell shoulder press",
+          "equipment": "Panca con schienale + 2 manubri",
+          "muscles": [
+            "Deltoide anteriore",
+            "Deltoide laterale",
+            "Tricipiti"
+          ],
+          "musclesPrimary": [
+            "Deltoide anteriore"
+          ],
+          "musclesSecondary": [
+            "Deltoide laterale",
+            "Tricipiti"
+          ],
+          "rest": "2 min",
+          "repRange": "8–12",
+          "loadLabel": "Kg per manubrio",
+          "guidance": "Schienale stabile; nessun dolore. Alternativa UNICA shoulder press se configurazione idonea.",
+          "sets": [
+            {
+              "kg": null,
+              "reps": 8
+            },
+            {
+              "kg": null,
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "id": "unica-cable-lateral-raise",
+          "name": "Alzate laterali al cavo",
+          "equipment": "UNICA · cavo basso/maniglia compatibile",
+          "muscles": [
+            "Deltoide laterale"
+          ],
+          "musclesPrimary": [
+            "Deltoide laterale"
+          ],
+          "musclesSecondary": [],
+          "rest": "75–90 sec",
+          "repRange": "12–20",
+          "loadLabel": "Carico UNICA (kg)",
+          "guidance": "Ripetizioni per lato; solo se il movimento e gli accessori sono compatibili con la macchina, altrimenti manubri.",
+          "sets": [
+            {
+              "kg": null,
+              "reps": 12
+            },
+            {
+              "kg": null,
+              "reps": 12
+            },
+            {
+              "kg": null,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "id": "db-calf-raise",
+          "name": "Calf raises",
+          "equipment": "2 manubri",
+          "muscles": [
+            "Polpacci"
+          ],
+          "musclesPrimary": [
+            "Polpacci"
+          ],
+          "musclesSecondary": [],
+          "rest": "75–90 sec",
+          "repRange": "12–20",
+          "loadLabel": "Kg per manubrio",
+          "guidance": "Ampiezza controllata.",
+          "sets": [
+            {
+              "kg": null,
+              "reps": 12
+            },
+            {
+              "kg": null,
+              "reps": 12
+            },
+            {
+              "kg": null,
+              "reps": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "back-biceps-b",
+      "name": "Dorso + bicipiti B",
+      "durationMinutes": 50,
+      "description": "13 serie. Impugnature sferiche opzionali per lavoro di presa leggero, solo se accessori e fissaggio sono idonei; non limitare il lavoro dorsale.",
+      "exercises": [
+        {
+          "id": "unica-lat-pulldown-alt",
+          "name": "Lat pulldown · presa alternativa",
+          "equipment": "UNICA",
+          "muscles": [
+            "Gran dorsale",
+            "Bicipiti/brachiale"
+          ],
+          "musclesPrimary": [
+            "Gran dorsale"
+          ],
+          "musclesSecondary": [
+            "Bicipiti/brachiale"
+          ],
+          "rest": "2–3 min",
+          "repRange": "8–12",
+          "loadLabel": "Carico UNICA (kg)",
+          "guidance": "Presa comoda e diversa da A: supina o neutra solo se accessorio appropriato; se indolore.",
+          "sets": [
+            {
+              "kg": null,
+              "reps": 8
+            },
+            {
+              "kg": null,
+              "reps": 8
+            },
+            {
+              "kg": null,
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "id": "trx-row",
+          "name": "TRX row",
+          "equipment": "TRX",
+          "muscles": [
+            "Schiena centrale",
+            "Gran dorsale",
+            "Deltoide posteriore",
+            "Bicipiti/brachiale"
+          ],
+          "musclesPrimary": [
+            "Schiena centrale"
+          ],
+          "musclesSecondary": [
+            "Gran dorsale",
+            "Deltoide posteriore",
+            "Bicipiti/brachiale"
+          ],
+          "rest": "2 min",
+          "repRange": "8–15",
+          "loadLabel": "Zavorra aggiunta (kg)",
+          "guidance": "Annotare inclinazione/posizione dei piedi.",
+          "sets": [
+            {
+              "kg": 0,
+              "reps": 8
+            },
+            {
+              "kg": 0,
+              "reps": 8
+            },
+            {
+              "kg": 0,
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "id": "db-reverse-fly",
+          "name": "Reverse fly su panca inclinata",
+          "equipment": "Panca inclinata + 2 manubri",
+          "muscles": [
+            "Deltoide posteriore",
+            "Schiena centrale"
+          ],
+          "musclesPrimary": [
+            "Deltoide posteriore"
+          ],
+          "musclesSecondary": [
+            "Schiena centrale"
+          ],
+          "rest": "75–90 sec",
+          "repRange": "12–20",
+          "loadLabel": "Kg per manubrio",
+          "guidance": "Petto appoggiato alla panca.",
+          "sets": [
+            {
+              "kg": null,
+              "reps": 12
+            },
+            {
+              "kg": null,
+              "reps": 12
+            },
+            {
+              "kg": null,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "id": "db-supinated-curl",
+          "name": "Dumbbell curl",
+          "equipment": "2 manubri",
+          "muscles": [
+            "Bicipiti/brachiale"
+          ],
+          "musclesPrimary": [
+            "Bicipiti/brachiale"
+          ],
+          "musclesSecondary": [],
+          "rest": "75–90 sec",
+          "repRange": "8–12",
+          "loadLabel": "Kg per manubrio",
+          "guidance": "",
+          "sets": [
+            {
+              "kg": null,
+              "reps": 8
+            },
+            {
+              "kg": null,
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "id": "db-hammer-curl",
+          "name": "Hammer curl",
+          "equipment": "2 manubri",
+          "muscles": [
+            "Bicipiti/brachiale"
+          ],
+          "musclesPrimary": [
+            "Bicipiti/brachiale"
+          ],
+          "musclesSecondary": [],
+          "rest": "75–90 sec",
+          "repRange": "10–15",
+          "loadLabel": "Kg per manubrio",
+          "guidance": "",
+          "sets": [
+            {
+              "kg": null,
+              "reps": 10
+            },
+            {
+              "kg": null,
+              "reps": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chest-triceps-b",
+      "name": "Petto + tricipiti B",
+      "durationMinutes": 55,
+      "description": "15 serie, inclusi 3 set isometrici di core. Niente shoulder press: già effettuata venerdì.",
+      "exercises": [
+        {
+          "id": "db-incline-press",
+          "name": "Incline dumbbell press",
+          "equipment": "Panca inclinabile + 2 manubri",
+          "muscles": [
+            "Petto",
+            "Deltoide anteriore",
+            "Tricipiti"
+          ],
+          "musclesPrimary": [
+            "Petto"
+          ],
+          "musclesSecondary": [
+            "Deltoide anteriore",
+            "Tricipiti"
+          ],
+          "rest": "2–3 min",
+          "repRange": "8–12",
+          "loadLabel": "Kg per manubrio",
+          "guidance": "Panca moderatamente inclinata, circa 15–30° se confortevole.",
+          "sets": [
+            {
+              "kg": null,
+              "reps": 8
+            },
+            {
+              "kg": null,
+              "reps": 8
+            },
+            {
+              "kg": null,
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "id": "unica-chest-press",
+          "name": "Chest press",
+          "equipment": "UNICA",
+          "muscles": [
+            "Petto",
+            "Deltoide anteriore",
+            "Tricipiti"
+          ],
+          "musclesPrimary": [
+            "Petto"
+          ],
+          "musclesSecondary": [
+            "Deltoide anteriore",
+            "Tricipiti"
+          ],
+          "rest": "2–3 min",
+          "repRange": "8–12",
+          "loadLabel": "Carico UNICA (kg)",
+          "guidance": "",
+          "sets": [
+            {
+              "kg": null,
+              "reps": 8
+            },
+            {
+              "kg": null,
+              "reps": 8
+            },
+            {
+              "kg": null,
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "id": "pushup-handles",
+          "name": "Push-up con maniglie",
+          "equipment": "Maniglie + corpo libero",
+          "muscles": [
+            "Petto",
+            "Deltoide anteriore",
+            "Tricipiti"
+          ],
+          "musclesPrimary": [
+            "Petto"
+          ],
+          "musclesSecondary": [
+            "Deltoide anteriore",
+            "Tricipiti"
+          ],
+          "rest": "90–120 sec",
+          "repRange": "8–15",
+          "loadLabel": "Zavorra aggiunta (kg)",
+          "guidance": "Scegli variante con mani rialzate se necessario. Giacca zavorrata soltanto dopo padronanza a corpo libero.",
+          "sets": [
+            {
+              "kg": 0,
+              "reps": 8
+            },
+            {
+              "kg": 0,
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "id": "unica-pushdown",
+          "name": "Triceps pushdown",
+          "equipment": "UNICA",
+          "muscles": [
+            "Tricipiti"
+          ],
+          "musclesPrimary": [
+            "Tricipiti"
+          ],
+          "musclesSecondary": [],
+          "rest": "75–90 sec",
+          "repRange": "10–15",
+          "loadLabel": "Carico UNICA (kg)",
+          "guidance": "Accessorio adatto e fissato correttamente.",
+          "sets": [
+            {
+              "kg": null,
+              "reps": 10
+            },
+            {
+              "kg": null,
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "id": "db-overhead-triceps",
+          "name": "Overhead dumbbell triceps extension",
+          "equipment": "1 manubrio + panca",
+          "muscles": [
+            "Tricipiti"
+          ],
+          "musclesPrimary": [
+            "Tricipiti"
+          ],
+          "musclesSecondary": [],
+          "rest": "75–90 sec",
+          "repRange": "10–15",
+          "loadLabel": "Kg del singolo manubrio",
+          "guidance": "Movimento controllato e indolore.",
+          "sets": [
+            {
+              "kg": null,
+              "reps": 10
+            },
+            {
+              "kg": null,
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "id": "plank",
+          "name": "Plank",
+          "equipment": "Tappetino",
+          "type": "timed_strength",
+          "muscles": [
+            "Core"
+          ],
+          "musclesPrimary": [
+            "Core"
+          ],
+          "musclesSecondary": [],
+          "rest": "60 sec",
+          "guidance": "30–45 secondi in posizione stabile; stop se perdi la tecnica.",
+          "sets": [
+            {
+              "seconds": 30
+            },
+            {
+              "seconds": 30
+            },
+            {
+              "seconds": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cardio-core",
+      "name": "Cardio + core",
+      "durationMinutes": 50,
+      "description": "Cardio aerobico e core; mobilità facoltativa.",
+      "exercises": [
+        {
+          "id": "walk-warmup",
+          "name": "Camminata di riscaldamento",
+          "equipment": "Tapis roulant",
+          "type": "cardio",
+          "muscles": [
+            "Cardio"
+          ],
+          "guidance": "Intensità facile.",
+          "sets": [
+            {
+              "minutes": 5
+            }
+          ]
+        },
+        {
+          "id": "aerobic-base",
+          "name": "Camminata inclinata o corsa leggera",
+          "equipment": "Tapis roulant",
+          "type": "cardio",
+          "muscles": [
+            "Cardio"
+          ],
+          "guidance": "Intensità moderata: si riesce a parlare, non a cantare comodamente; aumentare verso 35–40 minuti se tollerato.",
+          "sets": [
+            {
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "id": "walk-cooldown",
+          "name": "Defaticamento",
+          "equipment": "Tapis roulant",
+          "type": "cardio",
+          "muscles": [
+            "Cardio"
+          ],
+          "guidance": "Ridurre progressivamente velocità e inclinazione.",
+          "sets": [
+            {
+              "minutes": 5
+            }
+          ]
+        },
+        {
+          "id": "plank",
+          "name": "Plank",
+          "equipment": "Tappetino",
+          "type": "timed_strength",
+          "muscles": [
+            "Core"
+          ],
+          "musclesPrimary": [
+            "Core"
+          ],
+          "musclesSecondary": [],
+          "rest": "60 sec",
+          "guidance": "30–45 secondi in posizione stabile; stop se perdi la tecnica.",
+          "sets": [
+            {
+              "seconds": 30
+            },
+            {
+              "seconds": 30
+            },
+            {
+              "seconds": 30
+            }
+          ]
+        },
+        {
+          "id": "reverse-crunch",
+          "name": "Reverse crunch",
+          "equipment": "Tappetino",
+          "muscles": [
+            "Core"
+          ],
+          "musclesPrimary": [
+            "Core"
+          ],
+          "musclesSecondary": [],
+          "rest": "60–75 sec",
+          "repRange": "12–20",
+          "loadLabel": "Zavorra aggiunta (kg)",
+          "guidance": "",
+          "sets": [
+            {
+              "kg": 0,
+              "reps": 12
+            },
+            {
+              "kg": 0,
+              "reps": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "barrys-inspired",
+      "name": "Hybrid Special · Barry’s inspired",
+      "durationMinutes": 50,
+      "description": "Adattamento personale a blocchi RUN/LIFT, non una lezione ufficiale Barry’s. Solo dopo riadattamento; evitare di scendere dal nastro in movimento.",
+      "exercises": [
+        {
+          "id": "hybrid-warmup",
+          "name": "Warm-up",
+          "equipment": "Tapis roulant",
+          "type": "cardio",
+          "muscles": [
+            "Cardio"
+          ],
+          "guidance": "Facile, progressivo.",
+          "sets": [
+            {
+              "minutes": 5
+            }
+          ]
+        },
+        {
+          "id": "run-1",
+          "name": "RUN 1 · intervalli",
+          "equipment": "Tapis roulant",
+          "type": "cardio",
+          "muscles": [
+            "Cardio"
+          ],
+          "guidance": "2 min moderati + 4 × (1 min sostenuto + 1 min facile). Non sprint massimali.",
+          "sets": [
+            {
+              "minutes": 10
+            }
+          ]
+        },
+        {
+          "id": "lift-1",
+          "name": "LIFT 1 · lower body",
+          "equipment": "Manubri",
+          "type": "circuit",
+          "muscles": [
+            "Cardio"
+          ],
+          "guidance": "2 giri controllati: goblet squat 10–12, reverse lunge 8 per lato, recupero 30–60 s. RIR 3–4; se si termina prima, recuperare.",
+          "sets": [
+            {
+              "minutes": 10
+            }
+          ]
+        },
+        {
+          "id": "run-2",
+          "name": "RUN 2 · velocità/inclinazione",
+          "equipment": "Tapis roulant",
+          "type": "cardio",
+          "muscles": [
+            "Cardio"
+          ],
+          "guidance": "2 min moderati + 4 × (45 sec sostenuti + 75 sec facili), scegliendo velocità o inclinazione, non entrambe elevate.",
+          "sets": [
+            {
+              "minutes": 10
+            }
+          ]
+        },
+        {
+          "id": "lift-2",
+          "name": "LIFT 2 · upper body + core",
+          "equipment": "Panca + manubri",
+          "type": "circuit",
+          "muscles": [
+            "Cardio"
+          ],
+          "guidance": "2 giri: dumbbell bench press 10, rematore con appoggio 10 per lato, plank 30 s. RIR 3–4, recuperi secondo necessità.",
+          "sets": [
+            {
+              "minutes": 10
+            }
+          ]
+        },
+        {
+          "id": "hybrid-cooldown",
+          "name": "Cool-down",
+          "equipment": "Tapis roulant",
+          "type": "cardio",
+          "muscles": [
+            "Cardio"
+          ],
+          "guidance": "Camminata facile.",
+          "sets": [
+            {
+              "minutes": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trx-recovery",
+      "name": "TRX Functional / recovery",
+      "durationMinutes": 30,
+      "description": "Seduta leggera il giorno dopo Hybrid Special; riposo se recupero insufficiente.",
+      "exercises": [
+        {
+          "id": "trx-warmup",
+          "name": "Riscaldamento",
+          "equipment": "Corpo libero",
+          "type": "mobility",
+          "muscles": [
+            "Core"
+          ],
+          "guidance": "Mobilità e movimenti facili.",
+          "sets": [
+            {
+              "minutes": 5
+            }
+          ]
+        },
+        {
+          "id": "trx-circuit",
+          "name": "Circuito TRX leggero",
+          "equipment": "TRX",
+          "type": "circuit",
+          "muscles": [
+            "Cardio"
+          ],
+          "guidance": "2 giri: squat 10–12; row 8–12; chest press 8–12; hamstring curl 8–12; affondi assistiti 8 per lato; plank 20–30 s. Riposo 30–60 s, 2 min tra i giri; lasciare almeno 4 ripetizioni in riserva, senza esaurirsi. Il tempo residuo serve al recupero.",
+          "sets": [
+            {
+              "minutes": 20
+            }
+          ]
+        },
+        {
+          "id": "trx-mobility",
+          "name": "Stretching e mobilità",
+          "equipment": "Tappetino",
+          "type": "mobility",
+          "muscles": [
+            "Core"
+          ],
+          "guidance": "Gentile, senza forzare.",
+          "sets": [
+            {
+              "minutes": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "compatibility": "TRAIN/OS 2.0: schema 2, calendario di ciclo, forza, cardio, circuiti, mobilità e serie a tempo. Nessun collegamento automatico a servizi salute o ChatGPT.",
+  "sources": [
+    "https://acsm.org/resistance-training-guidelines-update-2026/",
+    "https://pubmed.ncbi.nlm.nih.gov/41343037/",
+    "https://pubmed.ncbi.nlm.nih.gov/39205815/",
+    "https://pubmed.ncbi.nlm.nih.gov/39593452/",
+    "https://www.technogym.com/en-INT/support/post/discover-all-unica-configurations/",
+    "https://www.barrys.com/the-workout/",
+    "https://pubmed.ncbi.nlm.nih.gov/34757594/"
+  ]
+}
